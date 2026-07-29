@@ -22,8 +22,11 @@ jobs:
           cache: 'npm'
       
       - name: Install frontend dependencies
-        run: npm install
         working-directory: ./frontend
+        run: |
+         rm -rf node_modules
+         rm -f package-lock.json
+         npm install
       
       - name: Run frontend linter
         run: npm run lint
