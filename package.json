@@ -1,6 +1,8 @@
 {
   "name": "taskflow-frontend",
   "version": "1.0.0",
+  "private": true,
+
   "dependencies": {
     "@headlessui/react": "^2.2.9",
     "@heroicons/react": "^2.2.0",
@@ -10,13 +12,18 @@
     "react-dom": "^18.2.0",
     "react-hot-toast": "^2.6.0",
     "react-router-dom": "^7.13.1",
-    "react-scripts": "^5.0.1"
+    "react-scripts": "5.0.1"
   },
+
   "scripts": {
     "start": "react-scripts start",
-    "build": "react-scripts build"
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "lint": "echo \"No lint configured\""
   },
+
   "proxy": "http://localhost:5000",
+
   "browserslist": {
     "production": [
       ">0.2%",
